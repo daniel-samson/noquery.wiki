@@ -74,7 +74,7 @@ $ready(() => {
   $listen('.image', 'resize', fixResizeImage))
   $ignore('.image', 'resize', fixResizeImage))
 })
-
+```
 
 ## Navigate
 ```javascript
