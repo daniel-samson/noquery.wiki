@@ -128,7 +128,7 @@ Make a trace request to a url and return a promise when the request has been com
 # Example
 ```javascript
 $ready(() => {
-	$post("/register", new FormData(document.querySelector('form')))
+	$post("/register", new FormData($1('form')))
 	.then((xhr) => $redirect('/login/firsttime'))
 	.catch((xhr) => console.error(xhr.responseText))
 })
