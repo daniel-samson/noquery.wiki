@@ -37,6 +37,19 @@ $toggleClassName(selector: String, classNameNeedle: String, classNameReplacement
 add or remove the classNameNeedle from all of elements that is a descendant of the baseElement on which it is invoked that matches the specified group of selectors. You can use classNameReplacement to replace the classNameNeedle with classNameReplacement.
 ***
 
+### Example
+```javascript
+$ready(() => {
+	$all('.nav-menu-item').forEach((item) => $listen(item, 'mouseout', (event) => {
+		$hide('.nav-menu-dropdown');	
+	}))
+
+	$all('.nav-menu-item').forEach((item) => $listen(item, 'mouseover', (event) => {
+		$show(event.target)	
+	}))
+})
+```
+
 ##  Handle Events
 ```javascript
 $ready(callback: function, parentNode = document: baseElement): undefined
