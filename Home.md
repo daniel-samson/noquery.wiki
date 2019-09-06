@@ -2,19 +2,28 @@ Welcome to the noquery wiki!
 
 
 ```javascript
-$ready(callback: function, parentNode: baseElement): undefined
+$ready(callback: function, parentNode = document: baseElement): undefined
+```
+wait for the element or document to become ready before calling the specified callback function.
+
+
+```javascript
+$1(selector: String, parentNode = document: baseElement): baseElement
+```
+returns the first element that is a descendant of the baseElement on which it is invoked that matches the specified group of selectors.
+
+
+```javascript
+$all(selector: String, parentNode = document: baseElement): Array baseElement
+```
+returns an array of elements that is a descendant of the baseElement on which it is invoked that matches the specified group of selectors.
+
+
+```javascript
+$show(selector: String, parentNode = document: baseElement): undefined
 ```
 ```javascript
-$1(selector: String, parentNode): baseElement
-```
-```javascript
-$all(selector: String, parentNode: baseElement): baseElement[]
-```
-```javascript
-$show(selector: String, parentNode: baseElement): undefined
-```
-```javascript
-$hide(selector: String, parentNode: baseElement): undefined
+$hide(selector: String, parentNode = document: baseElement): undefined
 ```
 ```javascript
 $toggleClassName(selector: String, classNameNeedle: String, classNameReplacement: String): undefined
