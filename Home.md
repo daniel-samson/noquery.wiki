@@ -40,13 +40,9 @@ add or remove the classNameNeedle from all of elements that is a descendant of t
 ### Example
 ```javascript
 $ready(() => {
-	$all('.nav-menu-item').forEach((item) => $listen(item, 'mouseout', (event) => {
-		$hide('.nav-menu-dropdown');	
-	}))
-
-	$all('.nav-menu-item').forEach((item) => $listen(item, 'mouseover', (event) => {
-		$show(event.target)	
-	}))
+  $hide('.nav-menu-dropdown')
+  $listen('.nav-menu-item', 'mouseout', () => $hide('.nav-menu-dropdown'))
+  $listen('.nav-menu-item', 'mouseover', (e) => $show(e.target))
 })
 ```
 
@@ -71,6 +67,14 @@ $ignore(selector: String, event: String, listener: function, useCapture: Boolean
 ```
 Ingore the event being called from an array of elements that is a descendant of the baseElement on which it is invoked that matches the specified group of selectors. Call the listener (or EventTarget) when even is being called.
 ***
+### Example
+```javascript
+$ready(() => {
+  $ready(() => $show('.popup') , $1('.popup')
+  $listen('.image', 'resize', fixResizeImage))
+  $ignore('.image', 'resize', fixResizeImage))
+})
+
 
 ## Navigate
 ```javascript
