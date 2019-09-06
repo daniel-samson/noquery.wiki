@@ -1,10 +1,4 @@
-
-
-```javascript
-$ready(callback: function, parentNode = document: baseElement): undefined
-```
-Wait for the element or document to become ready before calling the specified callback function:
-***
+## Fetch Element(s)
 ```javascript
 $1(selector: String, parentNode = document: baseElement): baseElement
 ```
@@ -15,6 +9,8 @@ $all(selector: String, parentNode = document: baseElement): Array baseElement
 ```
 returns an array of elements that is a descendant of the baseElement on which it is invoked that matches the specified group of selectors.
 ***
+
+## Manage CSS classes
 ```javascript
 $show(selector: String, parentNode = document: baseElement): undefined
 ```
@@ -29,6 +25,13 @@ add the "hidden" class from all of elements that is a descendant of the baseElem
 $toggleClassName(selector: String, classNameNeedle: String, classNameReplacement: String): undefined
 ```
 add or remove the classNameNeedle from all of elements that is a descendant of the baseElement on which it is invoked that matches the specified group of selectors. You can use classNameReplacement to replace the classNameNeedle with classNameReplacement.
+***
+
+##  Handle Events
+```javascript
+$ready(callback: function, parentNode = document: baseElement): undefined
+```
+Wait for the element or document to become ready before calling the specified callback function:
 ***
 ```javascript
 $stop(event: Event): undefined
@@ -45,11 +48,15 @@ $ignore(selector: String, event: String, listener: function, useCapture: Boolean
 ```
 Ingore the event being called from an array of elements that is a descendant of the baseElement on which it is invoked that matches the specified group of selectors. Call the listener (or EventTarget) when even is being called.
 ***
+
+## Navigate
 ```javascript
 $redirect(url: String): undefined
 ```
 Redirect the page to a new url.
 ***
+
+## Make Http Requests
 ```javascript
 $request(method: String, url: String, send: JSON|FormData): promise
 ```
