@@ -8,19 +8,19 @@ $ready(callback: function, parentNode: baseElement): undefined
 $1(selector: String, parentNode): baseElement
 ```
 ```javascript
-$all(selector, parentNode: baseElement): baseElement[]
+$all(selector: String, parentNode: baseElement): baseElement[]
 ```
 ```javascript
-$show(selector, parentNode: baseElement): undefined
+$show(selector: String, parentNode: baseElement): undefined
 ```
 ```javascript
-$hide(selector, parentNode: baseElement): undefined
+$hide(selector: String, parentNode: baseElement): undefined
 ```
 ```javascript
 $toggleClassName(selector: String, classNameNeedle: String, classNameReplacement: String): undefined
 ```
 ```javascript
-$stop(event): undefined
+$stop(event: Event): undefined
 ```
 ```javascript
 $listen(selector: String, event: String, listener: function): undefined
