@@ -125,7 +125,7 @@ $trace(url: String): promise
 Make a trace request to a url and return a promise when the request has been completed or errors.
 ***
 
-# Example
+### Example
 ```javascript
 $ready(() => {
 	$post("/register", new FormData($1('form')))
