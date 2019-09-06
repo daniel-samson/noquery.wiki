@@ -124,3 +124,12 @@ $trace(url: String): promise
 ```
 Make a trace request to a url and return a promise when the request has been completed or errors.
 ***
+
+# Example
+```javascript
+$ready(() => {
+	$post("/register", new FormData(document.querySelector('form')))
+	.then((xhr) => $redirect('/login/firsttime'))
+	.catch((xhr) => console.error(xhr.responseText))
+})
+```
