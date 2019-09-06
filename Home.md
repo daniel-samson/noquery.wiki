@@ -10,6 +10,16 @@ $all(selector: String, parentNode = document: baseElement): Array baseElement
 returns an array of elements that is a descendant of the baseElement on which it is invoked that matches the specified group of selectors.
 ***
 
+### Example
+```javascript
+$ready(() => {
+	let navMenu = $1('.nav-menu')
+	let navItems = $all('.nav-menu-items', navMenu)
+	navItems.forEach((item) => $listen(item, 'mouseover', onMouseoverNavItems))
+})
+```
+
+
 ## Manage CSS classes
 ```javascript
 $show(selector: String, parentNode = document: baseElement): undefined
