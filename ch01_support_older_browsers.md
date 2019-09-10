@@ -1,0 +1,6 @@
+When you need to support older browsers such as IE11 add the following to the head of
+```html
+ <!--[if IE]>
+   <script crossorigin="anonymous" src="https://polyfill.io/v3/polyfill.min.js?flags=always&features=es6"></script>
+  <![endif]-->
+```
