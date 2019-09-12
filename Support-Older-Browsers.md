@@ -7,5 +7,6 @@ When you need to support older browsers such as IE11 add the following to your h
 ```
 
 ## Avoid
-- You should also avoid using fat arrow functions.
+- fat arrow functions.
 - the spread operator (...)
+- template literals (use $viewStringLiteral instead)
