@@ -1,3 +1,4 @@
+## Polyfill
 When you need to support older browsers such as IE11 add the following to your html before including noquery
 ```html
  <!--[if IE]>
@@ -5,4 +6,6 @@ When you need to support older browsers such as IE11 add the following to your h
   <![endif]-->
 ```
 
-You should also avoid using fat arrow functions.
+## Avoid
+- You should also avoid using fat arrow functions.
+- the spread operator (...)
