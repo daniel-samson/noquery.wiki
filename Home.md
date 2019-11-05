@@ -60,7 +60,7 @@ Stop the event from further propagation of the current event in the capturing an
 ```javascript
 $listen(selector: String, event: String, listener: function): undefined
 ```
-Listen to the event being called from an array of elements that is a descendant of the baseElement on which it is invoked that matches the specified group of selectors. Call the listener (or EventTarget) when even is being called.
+Listen to the event being called from an array of elements that is a descendant of the baseElement on which it is invoked that matches the specified group of selectors. Call the listener (or EventTarget) when event is being called.
 ***
 ```javascript
 $ignore(selector: String, event: String, listener: function, useCapture: Boolean): undefined
